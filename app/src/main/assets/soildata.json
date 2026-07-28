@@ -1,0 +1,752 @@
+[
+    {
+        "timestamp": 1741274624553,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 24427,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 80.83028,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274629676,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 29464,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274634642,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 34501,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 82.05128,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274639568,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 39540,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 80.34188,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274644714,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 44576,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274649838,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 49613,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274654798,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 54650,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 81.80708,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274659755,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 59689,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.8,
+                "humidity": 43,
+                "airQuality": 78.87668,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274664875,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 64725,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 79.85348,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274669834,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 69762,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 79.36508,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274674929,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 74799,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274679915,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 79837,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 80.34188,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274685035,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 84873,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 78.87668,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274689996,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 89910,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.87668,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274695047,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 94947,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274700081,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 99986,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274705035,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 105022,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 77.89988,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274710153,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 110058,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.58608,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274715121,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 115095,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 81.07448,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274720152,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 120134,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274725265,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 125170,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.34188,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274730246,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 130207,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.34188,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741274735434,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 135243,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 79.85348,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275208165,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 4168,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.83028,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275213201,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 9204,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275218212,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 14241,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275223185,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 19280,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 77.89988,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275228218,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 24316,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 79.12088,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275233446,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 29353,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275238405,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 34390,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 78.87668,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275243525,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 39429,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 79.36508,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275248491,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 44465,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275253605,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 49502,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 79.60928,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275258565,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 54539,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 81.31868,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275263533,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 59577,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 43,
+                "airQuality": 79.60928,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275268614,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 64613,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 43,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275273764,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 69650,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 43,
+                "airQuality": 81.31868,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275278724,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 74687,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 43,
+                "airQuality": 79.36508,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275283684,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 79725,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 43,
+                "airQuality": 78.63248,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275288807,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 84761,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.58608,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275293774,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 89798,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 43,
+                "airQuality": 78.63248,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275298768,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 94835,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.58608,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275303780,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 99874,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275308804,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 104910,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 81.31868,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275313881,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 109947,
+            "qos": 0,
+            "payload": {
+                "temperature": 29.9,
+                "humidity": 44,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275318885,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 114984,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.38828,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275324006,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 120021,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 78.14408,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275329057,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 125057,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 79.85348,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275334017,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 130094,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 80.34188,
+                "soilMoisture": 100
+            }
+        }
+    },
+    {
+        "timestamp": 1741275339205,
+        "payload": {
+            "format": "json",
+            "topic": "sensor/data",
+            "timestamp": 135131,
+            "qos": 0,
+            "payload": {
+                "temperature": 30,
+                "humidity": 42,
+                "airQuality": 79.60928,
+                "soilMoisture": 100
+            }
+        }
+    }
+]

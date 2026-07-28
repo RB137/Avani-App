@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="rb.devspace.avani.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+
+
+    <fragment
+        android:id="@+id/dashFragment"
+        android:name="rb.devspace.avani.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dash" />
+
+    <fragment
+        android:id="@+id/reportFragment"
+        android:name="rb.devspace.avani.ReportFragment"
+        android:label="Report"
+        tools:layout="@layout/fragment_report" />
+
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="rb.devspace.avani.ContactFragment"
+        android:label="Contact"
+        tools:layout="@layout/fragment_contact" />
+
+    <fragment
+        android:id="@+id/enquiryFragment"
+        android:name="rb.devspace.avani.EnquiryFragment"
+        android:label="Enquiry"
+        tools:layout="@layout/fragment_enquiry" />
+
+</navigation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:gravity="center"
+    android:background="@drawable/rounded_box">
+
+    <!-- Profile Image (Circular) -->
+    <ImageView
+        android:id="@+id/teamImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_home"
+        android:background="@drawable/circle_shape"
+        android:padding="2dp" />
+
+    <!-- Name -->
+    <TextView
+        android:id="@+id/teamName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/descText1"
+        android:gravity="center"
+        android:paddingTop="6dp"/>
+
+    <!-- Role -->
+    <TextView
+        android:id="@+id/teamRole"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="@color/descText2"
+        android:gravity="center"/>
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/colorPrimary">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/ic_home" />
+
+    <item
+        android:id="@+id/nav_dash"
+        android:title="Dashboard"
+        android:icon="@drawable/ic_dash" />
+
+    <item
+        android:id="@+id/nav_report"
+        android:title="Report"
+        android:icon="@drawable/ic_report" />
+
+    <item
+        android:id="@+id/nav_contact"
+        android:title="Contact"
+        android:icon="@drawable/ic_contact" />
+
+    <item
+        android:id="@+id/nav_enquiry"
+        android:title="Enquiry"
+        android:icon="@drawable/ic_enquiry" />
+
+
+</menu>
